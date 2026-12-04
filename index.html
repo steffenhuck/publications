@@ -53,6 +53,33 @@
     .src, .co{ display: block; font-size: 0.92rem; font-weight: 300; }
     .co{ color: var(--muted); }
     .src em{ font-style: italic; }
+    .pubs a.extra{
+      display: inline-block;
+      font-weight: 500;
+      color: #a8566f;
+      position: relative;
+    }
+    .pubs a.extra::after{
+      content: attr(data-tip);
+      position: absolute;
+      left: calc(100% + 10px);
+      top: 50%;
+      transform: translateY(-50%);
+      white-space: nowrap;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg);
+      box-shadow: 0 1px 4px rgba(31, 36, 40, 0.12);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 300;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.1s ease;
+      z-index: 1;
+    }
+    .pubs a.extra:hover::after,
+    .pubs a.extra:focus-visible::after{ opacity: 1; }
   </style>
 </head>
 <body>
@@ -76,7 +103,7 @@
 <ol class="pubs">
 <li><span class="t"><a href="https://doi.org/10.1257/mic.20200030">Everyday econometricians: Selection neglect and overoptimism when learning from others</a></span><span class="src"><em>American Economic Journal: Microeconomics</em>, 16, 162–198</span><span class="co">with Kai Barron, Philippe Jehiel</span></li>
 <li><span class="t"><a href="https://doi.org/10.1016/j.geb.2024.05.005">Social learning with partial and aggregate information: Experimental evidence</a></span><span class="src"><em>Games and Economic Behavior</em>, 146, 292–307</span><span class="co">with Elisa Cavatorta, Antonio Guarino</span></li>
-<li><span class="t"><a href="https://doi.org/10.1371/journal.pone.0303133">Support for a right-wing populist party and subjective well-being: Experimental and survey evidence from Germany</a></span><span class="src"><em>PLoS ONE</em>, 19, e0303133</span><span class="co">with Maja Adena</span></li>
+<li><span class="t"><a href="https://doi.org/10.1371/journal.pone.0303133">Support for a right-wing populist party and subjective well-being: Experimental and survey evidence from Germany</a></span><span class="src"><em>PLoS ONE</em>, 19, e0303133&emsp;<a class="extra" href="https://steffenhuck.github.io/paper-to-game/primed/which-way-the-arrow-runs.html" data-tip="Which Way the Arrow Runs — play the paper" data-goatcounter-click="arrow-runs-game">game</a></span><span class="co">with Maja Adena</span></li>
 <li><span class="t"><a href="https://doi.org/10.1287/mnsc.2023.4702">Charitable giving by the poor: A field experiment in Kyrgyzstan</a></span><span class="src"><em>Management Science</em>, 70, 633–646</span><span class="co">with Maja Adena, Rustamdjan Hakimov</span></li>
 </ol>
 <h2 class="yr">2023</h2>
@@ -181,7 +208,7 @@
 <h2 class="yr">2005</h2>
 <ol class="pubs">
 <li><span class="t"><a href="https://doi.org/10.1162/jeea.2005.3.2-3.322">Learning trust</a></span><span class="src"><em>Journal of the European Economic Association</em>, 3, 322–329</span><span class="co">with Iris Bohnet, Heike Harmgart, Jean-Robert Tyran</span></li>
-<li><span class="t"><a href="https://doi.org/10.1111/j.1468-0297.2005.01015.x">Learning to like what you have: Explaining the endowment effect</a></span><span class="src"><em>Economic Journal</em>, 115, 689–702</span><span class="co">with Georg Kirchsteiger, Jörg Oechssler</span></li>
+<li><span class="t"><a href="https://doi.org/10.1111/j.1468-0297.2005.01015.x">Learning to like what you have: Explaining the endowment effect</a></span><span class="src"><em>Economic Journal</em>, 115, 689–702&emsp;<a class="extra" href="https://steffenhuck.github.io/the-endowments" data-tip="The Endowments — play the paper" data-goatcounter-click="endowments-game">game</a></span><span class="co">with Georg Kirchsteiger, Jörg Oechssler</span></li>
 <li><span class="t"><a href="https://doi.org/10.1016/j.physd.2004.10.004">GLAD: A simple adaptive strategy that yields cooperation in dilemma games</a></span><span class="src"><em>Physica D: Nonlinear Phenomena</em>, 200, 133–138</span><span class="co">with Hans-Theo Normann, Jörg Oechssler</span></li>
 <li><span class="t"><a href="https://doi.org/10.1016/j.geb.2004.03.006">Burning money and (pseudo) first-mover advantages: An experimental study on forward induction</a></span><span class="src"><em>Games and Economic Behavior</em>, 51, 109–127</span><span class="co">with Wieland Müller</span></li>
 <li><span class="t"><a href="https://doi.org/10.1628/093245605775075924">Moral cost, commitment, and committee size</a></span><span class="src"><em>Journal of Institutional and Theoretical Economics</em>, 161, 575–588</span><span class="co">with Kai Konrad</span></li>
@@ -219,7 +246,7 @@
 <li><span class="t"><a href="https://doi.org/10.1016/S0165-1765(01)00490-6">Big fish eat small fish: On merger in Stackelberg markets</a></span><span class="src"><em>Economics Letters</em>, 73, 213–217</span><span class="co">with Kai Konrad, Wieland Müller</span></li>
 <li><span class="t"><a href="https://doi.org/10.1006/game.2000.0829">The relevance of equal splits in ultimatum games</a></span><span class="src"><em>Games and Economic Behavior</em>, 37, 161–169</span><span class="co">with Werner Güth, Wieland Müller</span></li>
 <li><span class="t"><a href="https://doi.org/10.1111/1468-0297.00658">Stackelberg beats Cournot: On collusion and efficiency in experimental markets</a></span><span class="src"><em>Economic Journal</em>, 111, 749–766</span><span class="co">with Wieland Müller, Hans-Theo Normann</span></li>
-<li><span class="t"><a href="https://doi.org/10.1017/S0003055401000211">More order with less law: On contract enforcement, trust, and crowding</a></span><span class="src"><em>American Political Science Review</em>, 95, 131–144</span><span class="co">with Iris Bohnet, Bruno S. Frey</span></li>
+<li><span class="t"><a href="https://doi.org/10.1017/S0003055401000211">More order with less law: On contract enforcement, trust, and crowding</a></span><span class="src"><em>American Political Science Review</em>, 95, 131–144&emsp;<a class="extra" href="https://steffenhuck.github.io/paper-to-game/lesslaw/court-days.html" data-tip="Court Days — play the paper" data-goatcounter-click="court-days-game">game</a></span><span class="co">with Iris Bohnet, Bruno S. Frey</span></li>
 <li><span class="t"><a href="https://doi.org/10.1016/S0165-1765(00)00391-8">Market volatility and inequality in earnings: Experimental evidence</a></span><span class="src"><em>Economics Letters</em>, 70, 363–368</span><span class="co">with Hans-Theo Normann, Jörg Oechssler</span></li>
 <li><span class="t"><a href="https://doi.org/10.1016/S0165-1765(00)00311-6">Divisionalization in contests</a></span><span class="src"><em>Economics Letters</em>, 70, 89–93</span><span class="co">with Kai A. Konrad, Wieland Müller</span></li>
 </ol>
